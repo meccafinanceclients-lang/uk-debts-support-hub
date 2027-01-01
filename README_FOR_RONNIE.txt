@@ -9,7 +9,7 @@ January 2027 campaign — complete static website
    If you have the original higher-resolution transparent master of the same
    logo, substitute it without changing the design or proportions.
 3. The form requires amount, at least one type of debt, a concern and UK nation.
-   The destination is +44 7735 325 936. All WhatsApp links open a prepared message.
+   The destination is 07723 913 183 (UK helpline). All WhatsApp links open a prepared message.
    The visitor still needs to press Send. The site has no form database.
 4. Optional UTM source, medium and campaign values are added to messages.
    Use non-personal campaign labels, not customer identifiers. A Meta click ID is
@@ -41,8 +41,9 @@ January 2027 campaign — complete static website
      privacy notice, consent settings and financial-services eligibility.
    - Obtain and retain the actual customer reviews, five-star ratings and explicit
      approval for adapted wording; owner has confirmed approval and original
-     Trustpilot postings. Anonymous labels are used as reviewer names were not
-     supplied, and the copy states these are customer-approved accounts, not
+     Trustpilot postings. Reviewer names have been supplied by the owner; confirm permission to
+     publish full names alongside these financial experiences. The copy states
+     these are customer-approved accounts, not
      verbatim reviews. Check Trustpilot brand-use permissions and replace the static
      display with the verified official implementation when available.
    - Verify urgent-enforcement wording does not mislead visitors about deadlines.

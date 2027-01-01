@@ -26,7 +26,7 @@
   if(!doc) return;
   doc.documentElement.classList.add("js");
   const cfg = root.UKDSH_CONFIG || {};
-  const number = cfg.whatsappNumber || "447735325936";
+  const number = cfg.whatsappNumber || "447723913183";
   const campaign = getCampaign(root.location.search);
   const safeSiteUrl = cfg.siteUrl || root.location.origin+"/";
   const byId=id=>doc.getElementById(id);
